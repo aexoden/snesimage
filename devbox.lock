@@ -51,41 +51,41 @@
         }
       }
     },
-    "cargo-deny@0.20.2": {
-      "last_modified": "2026-10-24T03:22:33Z",
-      "resolved": "github:NixOS/nixpkgs/674a2028661e550a97400c1cc992b9cca9a668a1#cargo-deny",
+    "cargo-deny@0.22.3": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#cargo-deny",
       "source": "devbox-search",
-      "version": "0.20.2",
+      "version": "0.22.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/xhr5w7b93hn0lx2a6yahf63kjz7c42dw-cargo-deny-0.20.2",
+              "path": "/nix/store/izpnaiabw2cckjafb19r182nlzvay31s-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/xhr5w7b93hn0lx2a6yahf63kjz7c42dw-cargo-deny-0.20.2"
+          "store_path": "/nix/store/izpnaiabw2cckjafb19r182nlzvay31s-cargo-deny-0.22.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3bm2naqv96ri3vfljca4i8n9rb322i2j-cargo-deny-0.20.2",
+              "path": "/nix/store/zyr5jd41jd19jai1l2ky2cyi2agqasn5-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/3bm2naqv96ri3vfljca4i8n9rb322i2j-cargo-deny-0.20.2"
+          "store_path": "/nix/store/zyr5jd41jd19jai1l2ky2cyi2agqasn5-cargo-deny-0.22.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/d06nmx3jrs73dgb64k6wrpmisnnjr8pf-cargo-deny-0.20.2",
+              "path": "/nix/store/mr9xhw6a9pkq3z421xhbhbsf7p0nazx9-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/d06nmx3jrs73dgb64k6wrpmisnnjr8pf-cargo-deny-0.20.2"
+          "store_path": "/nix/store/mr9xhw6a9pkq3z421xhbhbsf7p0nazx9-cargo-deny-0.22.3"
         }
       }
     },
